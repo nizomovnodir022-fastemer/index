@@ -1,0 +1,55 @@
+body{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient( to right, #667eea 0%, #764ba2 100%);
+}
+.presentation{
+    background-color: white;
+    width: 1000px;
+    height: 450px;
+    margin-top: 120px;
+    margin-left: 150px;
+    border-radius: 20px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+.controls{
+    position: absolute;
+    top: 85%;
+    left: 70%;
+}
+.controls button{
+    border-radius: 10px;
+    border: 1px solid black;
+    background: linear-gradient( to right, #667eea 0%, #764ba2 100%);
+}
+.controls a{
+    text-decoration: none;
+}
+.presentation h4{
+    position: absolute;
+    top: 82%;
+    left: 85%;   
+}
+.presentation h2{
+    position: absolute;
+    top: 20%;
+    left: 15%;
+    color: #764ba2;
+    font-size: 38px;
+    margin-bottom: 40px;
+    border-bottom: 4px solid #667eea;
+    padding-bottom: 15px;
+    width: 900px;
+}
+.information{
+    width: 800px;
+    height: 210px;  
+    position: absolute;
+    top: 35%;
+    left: 15.5%;
+    background: #fff4e6;
+    border: 3px dashed #ff9800;/*dashed uzuq chiziqlar chizib berdadi*/
+    padding: 25px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
